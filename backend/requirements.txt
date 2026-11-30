@@ -1,0 +1,13 @@
+mcp==1.30.0
+langgraph==1.2.24
+langchain-core==1.8.5
+langchain-community==0.4.2
+langchain-mcp-adapters==0.3.2
+dashscope==2.1.2
+fastapi==0.165.0
+uvicorn==0.54.0
+httpx==0.29.0
+python-dotenv
+# tests
+pytest
+pytest-asyncio

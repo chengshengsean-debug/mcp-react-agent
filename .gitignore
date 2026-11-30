@@ -1,0 +1,9 @@
+.env
+*.env.local
+__pycache__/
+.pytest_cache/
+backend/output/
+node_modules/
+frontend/dist/
+.DS_Store
+.vscode/

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "python",
+      "args": ["mcp_servers/weather_server.py"],
+      "transport": "stdio"
+    },
+    "write": {
+      "command": "python",
+      "args": ["mcp_servers/write_server.py"],
+      "transport": "stdio"
+    },
+    "amap-maps": {
+      "transport": "sse",
+      "url": "${AMAP_MCP_URL}"
+    }
+  }
+}
